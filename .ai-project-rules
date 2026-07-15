@@ -1,0 +1,4 @@
+{
+  "instructions_file": "CLAUDE.md",
+  "note": "CLAUDE.md is the authoritative source for all project rules (stack, style, testing, architecture). This file exists only as a pointer for tooling that expects .ai-project-rules and should not duplicate its content."
+}
